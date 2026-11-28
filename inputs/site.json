@@ -1,0 +1,19 @@
+{
+  "circuit_revisions": {
+    "v1": {
+      "light": "meter-x",
+      "reference": "meter-y"
+    },
+    "v2": {
+      "light": "meter-x",
+      "reference": "meter-z"
+    }
+  },
+  "pulse_wh": 2,
+  "warm_overlap_min": 12,
+  "edge_slots": 2,
+  "acceptable_load_ratio": [
+    0.9,
+    1.1
+  ]
+}

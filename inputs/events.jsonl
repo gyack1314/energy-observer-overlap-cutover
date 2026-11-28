@@ -1,0 +1,23 @@
+{"received": 0, "kind": "wiring", "source": "rack", "data": {"rev": "v1", "at": 0}}
+{"received": 1, "kind": "plan", "source": "desk", "data": {"id": "P", "from": 12, "to": 37, "loops": ["light", "reference"], "replacement": "new"}}
+{"received": 3, "kind": "load", "source": "line", "data": {"range": [2, 14], "index": 1.0}}
+{"received": 4, "kind": "raw_receiver", "source": "new", "data": {"profile": "pulse_shadow", "observed": 4}}
+{"received": 6, "kind": "pulse", "source": "old", "data": {"meter": "meter-y", "sample_id": "y5", "at": 5, "value": 40, "epoch": 1}}
+{"received": 10, "kind": "pulse", "source": "old", "data": {"meter": "meter-x", "sample_id": "s10", "at": 10, "value": 80, "epoch": 1}}
+{"received": 13, "kind": "pulse", "source": "old", "data": {"meter": "meter-y", "sample_id": "y12", "at": 12, "value": 46, "epoch": 1}}
+{"received": 18, "kind": "pulse", "source": "old", "data": {"meter": "meter-x", "sample_id": "s18", "at": 18, "value": 100, "epoch": 1}}
+{"received": 19, "kind": "pulse", "source": "new", "data": {"meter": "meter-x", "sample_id": "s18", "at": 18, "value": 100, "epoch": 1}}
+{"received": 19, "kind": "shown", "source": "new", "data": {"meter": "meter-y", "range": [5, 18], "identified": ["y5", "y12"], "complete": true, "wiring": "v1"}}
+{"received": 20, "kind": "load", "source": "line", "data": {"range": [14, 22], "index": 1.04}}
+{"received": 21, "kind": "load", "source": "line", "data": {"range": [5, 18], "index": 1.02, "loop": "reference"}}
+{"received": 23, "kind": "bucket", "source": "new", "data": {"meter": "meter-x", "inputs": ["s10", "s18"], "range": [10, 20], "wh": 40}}
+{"received": 23, "kind": "accept_request", "source": "desk", "data": {"id": "M1", "hours": [5, 18], "loops": ["light", "reference"]}}
+{"received": 25, "kind": "active", "source": "new", "data": {"profile": "bucket", "observed": 23}}
+{"received": 28, "kind": "bucket", "source": "new", "data": {"meter": "meter-y", "inputs": ["y24", "y27"], "range": [20, 27], "wh": 52}}
+{"received": 30, "kind": "load", "source": "line", "data": {"range": [23, 35], "index": 1.23}}
+{"received": 33, "kind": "bucket", "source": "new", "data": {"meter": "meter-x", "inputs": ["s21", "s31"], "range": [21, 31], "wh": 38}}
+{"received": 36, "kind": "revert", "source": "new", "data": {"profile": "pulse", "observed": 34}}
+{"received": 38, "kind": "wiring", "source": "rack", "data": {"rev": "v2", "at": 26}}
+{"received": 47, "kind": "pulse", "source": "old", "data": {"meter": "meter-y", "sample_id": "y27", "at": 27, "value": 510, "epoch": 2}}
+{"received": 52, "kind": "accept_request", "source": "desk", "data": {"id": "M2", "hours": [10, 35], "loops": ["light", "reference"]}}
+{"received": 55, "kind": "bucket", "source": "new", "data": {"meter": "meter-z", "inputs": ["z33", "z46"], "range": [33, 46], "wh": 33}}
