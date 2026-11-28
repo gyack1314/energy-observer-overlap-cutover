@@ -3,13 +3,18 @@
 {"received": 3, "kind": "load", "source": "line", "data": {"range": [2, 14], "index": 1.0}}
 {"received": 4, "kind": "raw_receiver", "source": "new", "data": {"profile": "pulse_shadow", "observed": 4}}
 {"received": 6, "kind": "pulse", "source": "old", "data": {"meter": "meter-y", "sample_id": "y5", "at": 5, "value": 40, "epoch": 1}}
+{"received": 6, "kind": "pulse", "source": "old", "data": {"meter": "meter-x", "sample_id": "x5", "at": 5, "value": 70, "epoch": 1}}
 {"received": 10, "kind": "pulse", "source": "old", "data": {"meter": "meter-x", "sample_id": "s10", "at": 10, "value": 80, "epoch": 1}}
 {"received": 13, "kind": "pulse", "source": "old", "data": {"meter": "meter-y", "sample_id": "y12", "at": 12, "value": 46, "epoch": 1}}
 {"received": 18, "kind": "pulse", "source": "old", "data": {"meter": "meter-x", "sample_id": "s18", "at": 18, "value": 100, "epoch": 1}}
 {"received": 19, "kind": "pulse", "source": "new", "data": {"meter": "meter-x", "sample_id": "s18", "at": 18, "value": 100, "epoch": 1}}
 {"received": 19, "kind": "shown", "source": "new", "data": {"meter": "meter-y", "range": [5, 18], "identified": ["y5", "y12"], "complete": true, "wiring": "v1"}}
+{"received": 19, "kind": "pulse", "source": "old", "data": {"meter": "meter-y", "sample_id": "y18", "at": 18, "value": 55, "epoch": 1}}
 {"received": 20, "kind": "load", "source": "line", "data": {"range": [14, 22], "index": 1.04}}
+{"received": 20, "kind": "reference_observation", "source": "probe-y", "data": {"meter": "meter-y", "at": 18, "value_wh": 30, "interval": [5, 18], "load_scope": "reference", "wiring": "v1"}}
 {"received": 21, "kind": "load", "source": "line", "data": {"range": [5, 18], "index": 1.02, "loop": "reference"}}
+{"received": 21, "kind": "bucket", "source": "new", "data": {"meter": "meter-x", "inputs": ["x5", "s18"], "range": [5, 18], "wh": 60}}
+{"received": 21, "kind": "bucket", "source": "new", "data": {"meter": "meter-y", "inputs": ["y5", "y18"], "range": [5, 18], "wh": 30}}
 {"received": 23, "kind": "bucket", "source": "new", "data": {"meter": "meter-x", "inputs": ["s10", "s18"], "range": [10, 20], "wh": 40}}
 {"received": 23, "kind": "accept_request", "source": "desk", "data": {"id": "M1", "hours": [5, 18], "loops": ["light", "reference"]}}
 {"received": 25, "kind": "active", "source": "new", "data": {"profile": "bucket", "observed": 23}}
